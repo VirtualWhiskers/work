@@ -1,0 +1,70 @@
+@import '_config'
+
+.basket-input
+	max-width: 100%
+	width: 100%
+	border: 1px solid $stroke-light
+	font-size: 16px
+	font-weight: 400
+	line-height: 140%
+	color: $text-dark
+	height: 40px
+	padding: 9px 15px
+	background-color: white
+	border-radius: 2px
+	+mobile
+		height: 36px
+		padding: 8px 12px
+		font-size: 14px
+
+	&.error
+		border-color: $basket-error
+
+	&::placeholder
+		color: $text-secondary
+		font-size: 16px
+		+mobile
+			font-size: 14px
+
+	&:focus
+		border: 1px solid $stroke-light
+
+	&:focus-visible
+		outline: none
+		box-shadow: none
+
+	&:disabled
+
+	& + .error
+		font-size: 12px
+		font-weight: 400
+		line-height: 140%
+		color: $basket-error
+		position: absolute
+		bottom: -18px
+		left: 0
+		+mobile
+			font-size: 11px
+
+
+	&-wrap
+		display: flex
+		flex-flow: column
+		width: 100%
+		position: relative
+		gap: 8px
+		+mobile
+			gap: 6px
+
+
+	&__label
+		font-size: 14px
+		font-weight: 400
+		line-height: 140%
+		color: $text-dark
+		margin: 0
+		+mobile
+			font-size: 12px
+
+
+

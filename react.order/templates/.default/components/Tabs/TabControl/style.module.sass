@@ -1,0 +1,71 @@
+@import '_config'
+
+
+
+.tabs
+    display: flex
+    align-items: center
+    padding: 4px
+    gap: 4px
+    border-radius: 8px
+    background: $bg-light
+    width: fit-content
+    +mobile
+        padding: 2px
+        gap: 0
+        border-radius: 6px
+
+
+    &Item
+        padding: 9px 16px
+        margin: 0
+        border: none
+        color: $bg-dark
+        font-size: 16px
+        line-height: 140%
+        font-weight: 600
+        cursor: pointer
+        background: $bg-light
+        display: flex
+        flex-flow: column
+        justify-content: center
+        align-items: center
+        height: 100%
+        //transition: color .3s
+        +mobile
+            padding: 6px 10px
+            font-size: 13px
+
+        &:nth-child(2)
+            padding: 9px 20px
+            +mobile
+                padding: 6px 10px
+
+        &:hover
+            color: $text-accent
+
+        &.active
+            color: $text-accent
+            background-color: white
+            border-radius: 8px
+            pointer-events: none
+            +mobile
+                border-radius: 6px
+
+        &.disabled
+            pointer-events: none
+            opacity: .7
+
+
+        strong
+            font-size: 13px
+            line-height: 140%
+            font-weight: 500
+            margin-left: auto
+            +mobile
+                font-size: 11px
+
+        &Message
+            margin-top: 12px
+            color: $text-accent
+            font: 400 13px/140% $font

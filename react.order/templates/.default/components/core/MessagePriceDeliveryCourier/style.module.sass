@@ -1,0 +1,91 @@
+@import '_config'
+
+.message
+	display: flex
+	gap: 10px 30px
+	background-color: #fff
+	border: 1px solid $stroke-light
+	border-radius: 4px
+	padding: 24px 32px
+	justify-content: space-between
+	+tablet
+		padding: 24px
+		gap: 10px 16px
+	+mobile
+		padding: 12px
+		flex-flow: column
+
+	&Container
+		display: flex
+		flex-flow: column
+		gap: 12px
+		max-width: 100%
+		width: 100%
+
+		&Img
+			display: flex
+			justify-content: center
+			align-items: center
+			+mobile
+				justify-content: flex-start
+
+			svg
+				+tablet-mobile
+					height: 35px
+					width: auto
+
+	&Row
+		display: flex
+		align-items: center
+		justify-content: space-between
+		gap: 8px
+		+mobile
+			gap: 4px
+
+		&:nth-child(1)
+			font: 600 16px/140% $font
+			color: $text-dark
+			+mobile
+				font-size: 14px
+				line-height: 135%
+
+		&:nth-child(2)
+			font: 400 14px/140% $font
+			color: $text-grey
+			+mobile
+				font-size: 12px
+
+
+
+	&Box
+		display: flex
+		flex-flow: column
+		gap: 8px
+		+mobile
+			gap: 4px
+
+	&Price
+		color: $text-dark
+		font: 600 16px/140% $font
+		+mobile
+			font-size: 14px
+			line-height: 135%
+
+	&Alert
+		display: flex
+		gap: 8px
+		color: $text-accent
+		font: 600 13px/140% $font
+		+mobile
+			font-size: 12px
+			line-height: 120%
+
+		span
+			+mobile
+				margin-top: 2px
+
+		svg
+			min-width: 16px
+			margin-top: 2px
+			+mobile
+				margin-top: 0

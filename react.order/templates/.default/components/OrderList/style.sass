@@ -1,0 +1,65 @@
+@import '_config'
+
+.order-list
+	display: flex
+	flex-flow: column
+	gap: 16px
+	padding: 0 20px
+	margin-top: 23px
+	align-items: flex-start
+	+mobile
+		gap: 12px
+		padding: 0
+		margin-top: 0
+
+	&__title
+		font-size: 20px
+		margin: 0 !important
+		+mobile
+			font-size: 14px
+		&-wrap
+			display: flex
+			align-items: center
+			justify-content: space-between
+			width: 100%
+
+		&-btn
+			display: none
+			padding: 0
+			background-color: transparent
+			border: none
+			color: $text-accent
+			font-size: 14px
+			font-weight: 600
+			line-height: 140%
+			cursor: pointer
+			+mobile
+				display: block
+				text-decoration-line: underline
+			&:hover
+				text-decoration-line: none
+
+			&--change
+				display: block
+				margin-top: 16px
+
+			&--change-desc
+				display: block
+				align-content: flex-start
+				text-align: right
+				margin-top: 16px
+
+
+	&-grid
+		display: flex
+		flex-flow: column
+		border-top: 1px solid $stroke-light
+		width: 100%
+		+mobile
+			border: none
+			gap: 16px
+
+	&-rollable
+		margin-top: 16px
+
+

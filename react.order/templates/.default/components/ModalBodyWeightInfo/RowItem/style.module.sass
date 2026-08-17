@@ -1,0 +1,28 @@
+@import '_config'
+
+
+.row
+	display: flex
+	align-items: center
+	justify-content: space-between
+	gap: 32px
+
+	&Name, &Value
+		color: $text-dark
+		font: 400 16px/140% $font
+		+tablet
+			font-size: 14px
+		+mobile
+			font-size: 13px
+
+	&Value
+		font-weight: 600
+		color: $text-accent
+
+	& + .row
+		margin-top: 16px
+		+tablet
+			margin-top: 12px
+		+mobile
+			margin-top: 8px
+

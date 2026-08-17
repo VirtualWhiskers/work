@@ -1,0 +1,28 @@
+@import '_config'
+
+.info
+	display: flex
+	gap: 6px
+	padding: 8px
+	background-color: $bg-light
+	border-radius: 4px
+	+tablet
+		border-radius: 0
+		padding: 8px 12px
+	+mobile
+		padding: 4px 8px
+		border-radius: 0
+		gap: 4px
+		margin: 4px 0
+
+	svg
+		display: block
+		min-width: 12px
+		margin-top: 3px
+
+	&Text
+		color: $text-dark
+		font: 400 13px/140% $font
+		+tablet-mobile
+			font-size: 12px
+

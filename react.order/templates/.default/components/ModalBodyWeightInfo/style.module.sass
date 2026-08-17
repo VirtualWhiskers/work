@@ -1,0 +1,26 @@
+@import '_config'
+
+.content
+	display: flex
+	flex-flow: column
+	gap: 32px
+	+tablet
+		gap: 24px
+	+mobile
+		gap: 16px
+
+.container
+	display: flex
+	flex-flow: column
+
+
+.description
+	color: $text-dark
+	font: 600 16px/140% $font
+	margin-bottom: 20px
+	+tablet
+		font-size: 14px
+		margin-bottom: 16px
+	+mobile
+		font-size: 13px
+		margin-bottom: 12px

@@ -1,0 +1,78 @@
+@import '_config'
+
+
+
+.input
+    display: none
+
+    &:checked + label:after
+        display: inline-block
+        border-color: $red-new
+        background: $red-new
+
+    &:checked + label:before
+        border-color: $text-secondary
+        background: white
+
+    &:not(:checked):disabled + label:before
+        pointer-events: none
+        border-color: #E7E7E7
+        background: #F0F0F0
+
+    &:disabled + label:after
+        border-color: #E7E7E7
+        background: white
+        width: 8px
+        height: 8px
+        left: 6px
+        bottom: 4px
+
+    &:disabled + label:before
+        border-color: #CFCFCF
+        background: #CFCFCF
+
+    &:disabled + .label
+        cursor: none
+        pointer-events: none
+
+
+.label
+    font: 400 13px/140% $font
+    color: $text-dark
+    display: inline-block
+    cursor: pointer
+    position: relative
+    padding-left: 30px
+    margin-right: 0
+    user-select: none
+    margin-bottom: 0
+
+    &Disabled
+        color: $color-disadled
+
+    &:before, &:after
+        content: ""
+        display: inline-block
+        position: absolute
+        border-radius: 13px
+
+    &:before
+        width: 20px
+        height: 20px
+        border: 1px solid $text-secondary
+        left: 0
+        bottom: -2px
+
+    &:after
+        display: none
+        width: 10px
+        height: 10px
+        background: white
+        left: 5px
+        bottom: 3px
+
+    &:hover:before
+        opacity: 0.8
+
+
+

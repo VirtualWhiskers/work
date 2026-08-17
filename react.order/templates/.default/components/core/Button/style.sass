@@ -1,0 +1,42 @@
+@import '_config'
+
+.button-primary
+	font: 600 16px/140% $font
+	height: 48px
+	padding: 12px 20px
+	color: white
+	background: $text-accent
+	display: flex
+	align-items: center
+	justify-content: center
+	width: fit-content
+	border-radius: 4px
+	border: 1px solid transparent
+	cursor: pointer
+	outline: none
+	transition: opacity .3s ease, color .3s ease, background .3s ease, border .3s ease, box-shadow .3s ease
+	+mobile
+		height: 46px
+		padding: 14px 18px
+		font-size: 13px
+
+	&:hover
+		background: #E3173E
+		text-decoration: none
+		color: white
+
+	&:focus
+		border: 1px solid #E3173E
+		text-decoration: none
+		color: white
+		outline: none
+
+	&:active
+		background: #E3173E
+		text-decoration: none
+		color: white
+		outline: none
+
+	&:disabled
+		background-color: #CFCFCF
+		cursor: not-allowed

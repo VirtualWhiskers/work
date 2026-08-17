@@ -1,0 +1,54 @@
+@import '_config'
+
+.pickup-map
+	width: 100%
+	height: 100%
+	position: absolute
+	top: 0
+	right: 0
+
+	&__container
+		position: relative
+		min-height: 404px
+		height: 100%
+		width: 100%
+		border-radius: 4px
+		+mobile
+			min-height: 174px
+
+	&-ball
+		background-color: #fff
+		border-radius: 6px
+		padding: 4px 8px
+		+mobile
+			font-size: 13px
+
+
+.pickup-map .ymaps-2-1-79-balloon
+	box-shadow: none !important
+
+
+.pickup-map .ymaps-2-1-79-balloon__content
+	padding: 0 !important
+	background: transparent !important
+	margin: 0 !important
+	min-width: auto !important
+
+
+.pickup-map .ymaps-2-1-79-balloon__layout
+	background: transparent !important
+	border: none !important
+
+.pickup-map .ymaps-2-1-79-balloon_to_top .ymaps-2-1-79-balloon__tail, .ymaps-2-1-79-balloon__tail
+	background: transparent !important
+	box-shadow: none !important
+
+.pickup-map .ymaps-2-1-79-balloon__tail:after
+	width: 0 !important
+	height: 0 !important
+	background: transparent !important
+
+.ball
+	background-color: #fff
+	border-radius: 6px
+	padding: 4px 8px
